@@ -49,3 +49,11 @@ a.social-icon-link{display:inline-flex;align-items:center;justify-content:center
 .contact-bar .social-icon-link{padding:6px;min-width:36px;min-height:36px}
 .contact-bar .wrap>span{display:flex;align-items:center;gap:4px}
 .blog-side-box .social-icon-link{width:44px;min-height:44px}
+
+/* Original Lectio banner: full image, native link and readable mobile CTA. */
+.lectio-banner{padding-top:24px}
+.lectio-banner-link{display:block;color:#795900;text-decoration:none}
+.lectio-banner-link img{display:block;width:100%;height:auto}
+.lectio-banner-link span{display:block;text-align:center;padding:12px;font-size:16px;font-weight:700;border:1px solid #B18400;border-top:0}
+.lectio-banner-link:focus-visible{outline:3px solid #795900;outline-offset:4px}
+.lectio-banner-link:hover span{text-decoration:underline}
