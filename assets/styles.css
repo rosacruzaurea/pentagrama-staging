@@ -51,7 +51,7 @@ a.social-icon-link{display:inline-flex;align-items:center;justify-content:center
 .blog-side-box .social-icon-link{width:44px;min-height:44px}
 
 /* Original Lectio banner: full image, native link and keyboard focus. */
-.lectio-banner{padding-top:24px}
+.lectio-banner{width:100%;padding-top:24px}
 .lectio-banner-link{display:block;color:#795900;text-decoration:none}
 .lectio-banner-link img{display:block;width:100%;height:auto}
-.lectio-banner-link:focus-visible{outline:3px solid #795900;outline-offset:4px}
+.lectio-banner-link:focus-visible{outline:3px solid #795900;outline-offset:-4px}
